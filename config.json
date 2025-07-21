@@ -1,0 +1,8 @@
+{
+  "log_level": "INFO",
+  "eviction_policy": "LRU",
+  "capacity": 50,
+  "default_ttl": 5,
+  "sweep_interval_seconds": 2,
+  "persistence_file": "cache_dump.json"
+}
