@@ -55,10 +55,10 @@ private:
 
     size_t max_capacity_;
     int min_freq_;
-    std::unordered_map<std::string, CacheNode> cache_map_;         // key → node
-    std::unordered_map<int, std::list<std::string>> freq_buckets_; // freq → list of keys
+    std::unordered_map<std::string, CacheNode> cache_map_;
+    std::unordered_map<int, std::list<std::string>> freq_buckets_;
     mutable std::mutex mutex_;
 
 };
 
-} // namespace cacheit
+}
